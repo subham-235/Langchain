@@ -1,0 +1,16 @@
+# Environment variables / secrets
+.env
+
+# Python
+venv/
+venv311/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector databases (optional)
+chroma_db/
+faiss_index/
