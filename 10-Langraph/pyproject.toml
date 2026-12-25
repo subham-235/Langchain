@@ -1,0 +1,20 @@
+[project]
+name = "10-langraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Subham Dey", email = "sarmisthaad@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+10-langraph = "_10_langraph:main"
+
+[tool.uv.build-backend]
+module-name = "_10_langraph"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
