@@ -12,7 +12,7 @@ from langgraph.graph import StateGraph,START,END
 from langgraph.prebuilt import ToolNode
 from langgraph.prebuilt import tools_condition
 
-load_dotenv()
+load_dotenv(override=True)
 
 os.environ["GROQ_API_KEY"]=os.getenv("GROQ_API_KEY")
 os.environ["LANGSMITH_API_KEY"]=os.getenv("LANGCHAIN_API_KEY")
@@ -20,7 +20,7 @@ os.environ["LANGSMITH_TRACING"]="true"
 os.environ["LANGSMITH_PROJECT"]="TestProject"
 
 from langchain.chat_models import init_chat_model
-llm=init_chat_model("groq:llama3-8b-8192")
+llm=init_chat_model("groq:openai/gpt-oss-120b")
 
 class State(TypedDict):
     messages:Annotated[list[BaseMessage],add_messages]

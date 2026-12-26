@@ -11,6 +11,7 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Vector databases (optional)
+# Vector databases / local runtime state
 chroma_db/
 faiss_index/
+.langgraph_api/
